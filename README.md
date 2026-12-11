@@ -1,8 +1,6 @@
-# Control de temperatura TCLab en MATLAB
+# Diseño y análisis de un sistema de control realimentado en TCLab
 
-**Identificación experimental y comparación de cuatro estrategias de control** para una planta térmica de laboratorio. El trabajo usa TCLab como modelo a escala de una cámara climática y estudia tanto el seguimiento de temperatura como el rechazo de perturbaciones.
-
-Proyecto académico en equipo (2026).
+Proyecto académico en equipo de la Universidad de Costa Rica (2026). Se identificó la dinámica de una planta térmica a partir de datos experimentales y se compararon en MATLAB cuatro estrategias de control en lazo cerrado. La comparación evaluó el seguimiento de la referencia de temperatura, el rechazo de perturbaciones y la robustez. Se utilizó TCLab como modelo a escala de una cámara climática.
 
 ![Esquema del lazo de control de temperatura TCLab](figuras/diagrama-tclab.png)
 
